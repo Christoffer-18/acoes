@@ -1,0 +1,11 @@
+Aqui ficam as configurações.
+
+database.php
+    host
+    usuario
+    senha
+    banco
+brapi.php
+    token
+    url base
+Assim fica fácil trocar depois.

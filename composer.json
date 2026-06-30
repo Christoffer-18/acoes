@@ -1,0 +1,16 @@
+{
+    "name": "chris/acoes",
+    "description": "Sistema para análise de ações",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Christoffer-18",
+            "email": "christofferantonio04@gmail.com"
+        }
+    ],
+    "require": {}
+}

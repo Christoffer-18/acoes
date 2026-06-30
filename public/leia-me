@@ -1,0 +1,7 @@
+É a porta de entrada.
+Tudo que o navegador acessa fica aqui.
+Quando alguém entrar em:
+
+localhost/acoes
+o navegador vai cair aqui.
+Nunca acessa diretamente o restante do projeto.

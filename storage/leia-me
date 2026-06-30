@@ -1,0 +1,9 @@
+Tudo que o sistema gera.
+logs/
+cache/
+uploads/
+
+Exemplo
+erro.log
+ou
+usuario.png
