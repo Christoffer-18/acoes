@@ -1,0 +1,24 @@
+*{
+    /* Aplica essas configurações para TODOS os elementos da página */
+    margin: 0; /* Remove margem padrão do navegador */
+    padding: 0; /* Remove espaçamento interno padrão */
+    box-sizing: border-box; /* Inclui padding e borda dentro da largura/altura */
+    font-family: 'poppins', sans-serif; /* Define a fonte padrão do site */
+    font-size: 18px; /* Define tamanho base da fonte */
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #dbdbdb;
+}
+
+.login{
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
