@@ -12,7 +12,7 @@ require_once __DIR__ . '/includes/head.php';
 
                         <h1>Entre em Ações Fácil</h1>
 
-                        <form action="/acoes/public/login/autenticar" method="post">
+                        <form action="/acoes/login/autenticar" method="post">
 
                             <div class="mb-3">
                                 <label>Email</label>
@@ -25,7 +25,7 @@ require_once __DIR__ . '/includes/head.php';
                             </div>
 
                             <div class="mb-3">
-                                <button type="submit" class="btn btn-primary">
+                                <button type="submit" onclick="" class="btn btn-primary">
                                     Enviar
                                 </button>
                             </div>
@@ -38,6 +38,7 @@ require_once __DIR__ . '/includes/head.php';
         </div>
     </div>
 </div>
+
 
 </body>
 

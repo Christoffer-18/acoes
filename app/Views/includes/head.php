@@ -16,7 +16,7 @@ $titulo = $titulo ?? 'Ações Fácil';
           rel="stylesheet">
 
     <!-- Meu CSS -->
-    <link rel="stylesheet" href="/acoes/public/css/style.css">
+    <link rel="stylesheet" href="/acoes/css/style.css">
 
 </head>
 

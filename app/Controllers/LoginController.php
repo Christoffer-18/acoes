@@ -18,7 +18,7 @@ class LoginController
         $senha = $_POST['senha'] ?? '';
 
         if (empty($email) || empty($senha)) {
-            header('Location: /acoes/public/login?erro=campos');
+            header('Location: /acoes/login?erro=campos');
             exit;
         }
 
@@ -45,12 +45,12 @@ class LoginController
             $_SESSION['nome'] = $row->nome;
             $_SESSION['tipo'] = $row->tipo;
 
-            header('Location: /acoes/public/');
+            header('Location: /acoes/');
             exit;
 
         } else {
 
-            header('Location: /acoes/public/login?erro=login');
+            header('Location: /acoes/login?erro=login');
             exit;
         }
     }
@@ -59,7 +59,7 @@ class LoginController
         $_SESSION = [];
         session_destroy();
 
-        header('Location: /acoes/public/login');
+        header('Location: /acoes/login');
         exit;
     }
 }

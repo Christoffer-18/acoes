@@ -9,7 +9,7 @@ class Router
 {
     public function dispatch()
     {
-        $basePath = '/acoes/public'; // onde o site mora no XAMPP
+        $basePath = '/acoes'; // onde o site mora no XAMPP
 
         // 1. Pega só o caminho da URL
         // Ex: "/acoes/public/login/autenticar"
@@ -33,7 +33,7 @@ class Router
         // 5. Decide qual Controller chamar!
         if ($uri === '/' && $method === 'GET') {
             if (empty($_SESSION['idusuarios'])) {
-                header('Location: /acoes/public/login');
+                header('Location: /acoes/login');
                 // header('Location: /acoes/Controllers/LoginController'); // não logado? vai pro login
                 exit;
             }
